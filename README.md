@@ -1,4 +1,4 @@
-<img src="./floorplan.svg" alt="Floor plan of a small house where each room is one of my projects: Dwelly, SprintVault, TalentSift, whose walls are up and wiring is next, and Summa Cum Loud, a games room with its own front door." width="100%">
+<img src="./house-plan.svg" alt="Floor plan of a small house where each room is one of my projects: Dwelly, SprintVault, TalentSift, whose walls are up and wiring is next, and Summa Cum Loud, a games room with its own front door." width="100%">
 
 # Hi, I'm Anik
 
