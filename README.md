@@ -1,10 +1,10 @@
-<img src="./floorplan.svg" alt="Floor plan of a small house where each room is one of my projects: Dwelly, SprintVault, and TalentSift, whose walls are up and wiring is next." width="100%">
+<img src="./floorplan.svg" alt="Floor plan of a small house where each room is one of my projects: Dwelly, SprintVault, TalentSift, whose walls are up and wiring is next, and Summa Cum Loud, a games room with its own front door." width="100%">
 
 # Hi, I'm Anik
 
 I'm a third-year Computer Engineering student at Mukesh Patel School of Technology Management and Engineering. I build Android apps in Kotlin and Compose, and lately web apps in TypeScript and Next.js. I built an app that ranks job applicants on evidence, and I'm hoping recruiters don't run it on me.
 
-The drawing above is roughly what my GitHub looks like right now: one room people live in, one I helped put up, and one where the walls just went up and the wiring is next.
+The drawing above is roughly what my GitHub looks like right now: one room people live in, one I helped put up, one where the walls just went up and the wiring is next, and a games room with its own front door because of the noise.
 
 ## What I'm working on
 
